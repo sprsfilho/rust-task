@@ -1,0 +1,1 @@
+console.log("Front rodando no rust")
